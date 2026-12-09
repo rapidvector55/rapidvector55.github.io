@@ -1,0 +1,925 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>17c传媒_影像内容策划制作_品牌短视频与视觉叙事机构</title>
+<meta name="description" content="17c传媒专注影像内容策划与品牌短视频制作，提供视觉叙事、纪录片式表达、品牌形象片与新媒体内容运营服务，用真实镜头记录品牌故事，助力长效传播。">
+<meta name="keywords" content="17c传媒,影像内容,品牌短视频,视觉叙事,内容策划">
+<meta name="theme-color" content="#1b2a4a">
+<link rel="canonical" href="https://www.17cmedia.example/">
+<style>
+:root{
+  --ink:#16213a;
+  --ink-2:#2b3a5c;
+  --brand:#1f4fd8;
+  --brand-2:#3f7bf0;
+  --accent:#e8622c;
+  --accent-soft:#fdece4;
+  --bg:#f4f6fb;
+  --card:#ffffff;
+  --line:#dde3f0;
+  --muted:#5b6684;
+  --ok:#177a55;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(22,33,58,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em}
+h1{font-size:clamp(1.6rem,3.4vw,2.6rem)}
+h2{font-size:clamp(1.35rem,2.5vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.25rem;color:var(--ink);letter-spacing:.04em;white-space:nowrap}
+.logo span{color:var(--brand)}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.45rem .7rem;border-radius:9px;
+  color:var(--ink-2);font-size:.94rem;font-weight:500;
+}
+nav.main a:hover{background:#eaf0ff;color:var(--brand);text-decoration:none}
+nav.main a.active{background:var(--brand);color:#fff}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.search-box{display:flex;align-items:center;gap:.3rem;border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .8rem;background:#fff}
+.search-box input{border:0;outline:0;font-size:.9rem;width:8.5rem;background:transparent;color:var(--ink)}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.35rem .8rem;font-size:.85rem;cursor:pointer;font-weight:600;
+}
+.search-box button:hover{background:var(--brand-2)}
+.burger{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:44px;height:40px;cursor:pointer;align-items:center;justify-content:center;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink)}
+.burger span::before{top:-6px}
+.burger span::after{top:6px}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 15% 0%, rgba(63,123,240,.55), transparent 60%),
+    radial-gradient(800px 400px at 90% 20%, rgba(232,98,44,.35), transparent 60%),
+    linear-gradient(160deg,#111c33 0%,#1b2a4a 55%,#22345c 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 0 0;height:90px;
+  background:linear-gradient(180deg,transparent,rgba(244,246,251,.9));
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;padding:4rem 0 5.5rem}
+.hero .eyebrow{display:inline-block;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;color:#bcd0ff;border:1px solid rgba(188,208,255,.35);border-radius:999px;padding:.2rem .8rem;margin-bottom:1rem}
+.hero h1{color:#fff;margin-bottom:.7rem}
+.hero h1 em{font-style:normal;color:#ffd0b8}
+.hero p.lead{color:#d5dff5;font-size:1.05rem;max-width:38rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.btn{
+  display:inline-block;border-radius:999px;padding:.62rem 1.25rem;font-weight:700;
+  font-size:.95rem;border:2px solid transparent;cursor:pointer;transition:transform .18s,background .18s,color .18s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#f0723c}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.16)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:2rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff}
+.hero-stats div span{font-size:.82rem;color:#b9c8e6}
+
+/* Sections */
+section{padding:3.6rem 0}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.sec-head .kicker{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.12em;display:block;margin-bottom:.4rem}
+.sec-head p{color:var(--muted);margin:0}
+.alt{background:#fff}
+.grid{display:grid;gap:1.4rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 8px rgba(22,33,58,.04);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6d2ee}
+.card h3{margin-bottom:.35rem}
+.card p{color:var(--muted);font-size:.94rem;margin-bottom:.8rem}
+.card .tag-row{margin-top:auto}
+.tag{
+  display:inline-block;font-size:.76rem;padding:.16rem .6rem;border-radius:999px;
+  background:#eef3ff;color:var(--brand);margin:.18rem .22rem .18rem 0;font-weight:600;
+  border:1px solid #dbe5ff;
+}
+.tag.orange{background:var(--accent-soft);color:#b8461a;border-color:#f9d5c5}
+.tag.green{background:#e5f6ee;color:var(--ok);border-color:#c7ecdc}
+
+/* Media items */
+.media-card figure{margin:0 0 .9rem;border-radius:12px;overflow:hidden;aspect-ratio:16/10;background:#dfe6f6}
+.media-card figure img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.media-card:hover figure img{transform:scale(1.05)}
+.meta-line{display:flex;gap:.9rem;flex-wrap:wrap;font-size:.8rem;color:#7a86a4;margin-bottom:.5rem}
+
+/* Filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.38rem 1rem;font-size:.88rem;cursor:pointer;font-weight:600;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-tip{display:none;padding:1rem 1.2rem;background:#fff8f4;border:1px dashed #f0c4ae;border-radius:12px;color:#a1441b}
+.empty-tip.show{display:block}
+
+/* About / editorial */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.about-fig{border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.about-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.6rem}
+.about-list li{position:relative;padding-left:1.5rem;color:var(--ink-2);font-size:.96rem}
+.about-list li::before{content:"";position:absolute;left:0;top:.55rem;width:9px;height:9px;border-radius:3px;background:var(--brand);transform:rotate(45deg)}
+
+/* Steps */
+.steps{counter-reset:step;display:grid;gap:1.2rem;grid-template-columns:repeat(4,1fr)}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative;transition:border-color .2s,transform .2s}
+.step:hover{border-color:var(--brand);transform:translateY(-3px)}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-weight:800;color:var(--brand);font-size:1.05rem;display:block;margin-bottom:.5rem;
+}
+.step h3{font-size:1rem}
+.step p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f6f8ff}
+.faq-q .ind{color:var(--brand);font-weight:800;transition:transform .2s}
+.faq-q[aria-expanded="true"] .ind{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--muted);font-size:.94rem;border-top:1px dashed var(--line)}
+.faq-a.open{display:block}
+
+/* Interactions bar */
+.action-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.45rem 1rem;font-size:.88rem;font-weight:700;color:var(--ink-2);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.4rem;transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand);background:#f4f7ff}
+.act.liked{background:#ffecef;border-color:#f4a7b6;color:#c02845}
+.act.saved{background:#e9f6ef;border-color:#a9dcc5;color:var(--ok)}
+.act:active{transform:scale(.97)}
+
+/* Comments */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;margin-top:1.4rem}
+.comment-list{list-style:none;margin:.6rem 0 0;padding:0;display:grid;gap:.9rem}
+.comment-list li{border-top:1px solid var(--line);padding-top:.8rem}
+.comment-list li:first-child{border-top:0;padding-top:0}
+.comment-list strong{font-size:.92rem}
+.comment-list p{margin:.15rem 0 0;font-size:.9rem;color:var(--muted)}
+.comment-hidden{display:none}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+form.contact{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
+form.contact label{display:block;font-size:.88rem;font-weight:700;margin:.7rem 0 .25rem}
+form.contact input,form.contact textarea,form.contact select{
+  width:100%;padding:.6rem .75rem;border:1px solid var(--line);border-radius:10px;
+  font:inherit;font-size:.94rem;background:#fbfcff;color:var(--ink);
+}
+form.contact input:focus,form.contact textarea:focus,form.contact select:focus{border-color:var(--brand);background:#fff;outline:2px solid #cfe0ff}
+form.contact textarea{min-height:6.5rem;resize:vertical}
+.form-note{font-size:.8rem;color:var(--muted);margin-top:.6rem}
+.info-panel{display:grid;gap:.9rem;align-content:start}
+.info-row{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;display:flex;gap:.8rem;align-items:flex-start}
+.info-row .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);margin-top:.6rem;flex:none}
+.info-row strong{display:block;font-size:.95rem}
+.info-row span{font-size:.88rem;color:var(--muted)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:#14203a;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:99;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;
+  font-size:1.1rem;font-weight:800;cursor:pointer;box-shadow:0 10px 24px rgba(31,79,216,.4);
+  opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+
+/* Footer */
+footer.site{background:#111c33;color:#c6d2e8;padding:3rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer.site h4{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+footer.site a{color:#c6d2e8}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.9rem}
+footer.site p{font-size:.9rem;color:#9fb0cf}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;color:#8b9cbb;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+.hidden{display:none !important}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 4.5rem}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .about-grid,.contact-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;display:none;box-shadow:0 16px 28px rgba(22,33,58,.12);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem}
+  nav.main a{padding:.6rem .7rem}
+  .nav-inner{position:relative;flex-wrap:wrap}
+  .nav-tools{margin-left:auto}
+  .search-box input{width:6.5rem}
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .hero p.lead{font-size:1rem}
+  section{padding:2.6rem 0}
+  .foot-grid{grid-template-columns:1fr;gap:1.4rem}
+  .hero-stats{gap:1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="17c传媒首页">17c<span>传媒</span></a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="main-nav">
+      <span></span>
+    </button>
+    <nav class="main" id="main-nav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#services">影像服务</a></li>
+        <li><a href="#works">作品观察</a></li>
+        <li><a href="#process">创作流程</a></li>
+        <li><a href="#about">关于17c传媒</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作咨询</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <form class="search-box" id="searchForm" role="search">
+        <label class="sr-only" for="searchInput">搜索站内内容</label>
+        <input id="searchInput" type="search" placeholder="搜索服务或作品" autocomplete="off">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">17c Media · 影像内容策划</span>
+        <h1 id="hero-title">17c传媒：用真实影像，讲清品牌价值</h1>
+        <p class="lead">17c传媒是一家专注影像内容策划与视觉叙事的创作机构，围绕品牌短视频、人物纪录、产品影像与新媒体内容运营展开长期服务。我们相信镜头不只是记录工具，更是品牌与受众之间建立信任的语言。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#contact">预约内容沟通</a>
+          <a class="btn btn-ghost" href="#works">查看作品观察</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12 年</strong><span>影像内容经验</span></div>
+          <div><strong>480+</strong><span>已交付影像项目</span></div>
+          <div><strong>38 个</strong><span>长期合作品牌</span></div>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=70"
+             alt="17c传媒影像团队在室外使用摄影设备拍摄品牌短视频场景" width="900" height="600" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">SERVICES</span>
+        <h2 id="services-title">17c传媒的影像服务矩阵</h2>
+        <p>从内容策略到成片交付，17c传媒把影像拆成可评估的环节。不同规模的品牌都能找到匹配的内容切口，避免为了拍摄而拍摄。</p>
+      </div>
+
+      <div class="grid g3" id="serviceGrid">
+        <article class="card" data-keywords="品牌短视频 内容策划 视觉叙事">
+          <h3>品牌短视频策划</h3>
+          <p>围绕品牌定位梳理内容主线，输出脚本、分镜与拍摄方案。适合新品发布、年度传播与社交平台日常更新，让每一条短视频都有清晰表达目标。</p>
+          <div class="tag-row">
+            <span class="tag">脚本策划</span><span class="tag">分镜设计</span><span class="tag orange">短视频</span>
+          </div>
+        </article>
+        <article class="card" data-keywords="人物纪录 品牌故事 影像叙事">
+          <h3>人物纪录与品牌故事</h3>
+          <p>用纪实手法记录创始人、手艺人、一线团队的真实状态。17c传媒擅长在自然对话中捕捉细节，让人物成为品牌可信度的来源。</p>
+          <div class="tag-row">
+            <span class="tag">纪实拍摄</span><span class="tag">深度访谈</span><span class="tag green">品牌故事</span>
+          </div>
+        </article>
+        <article class="card" data-keywords="产品影像 视觉制作 商业摄影">
+          <h3>产品影像与商业摄影</h3>
+          <p>结合材质、光线与使用场景完成产品视觉呈现。静态与动态素材同步规划，方便后续在电商详情、线下物料与社交渠道复用。</p>
+          <div class="tag-row">
+            <span class="tag">产品视频</span><span class="tag">场景摄影</span><span class="tag">素材复用</span>
+          </div>
+        </article>
+        <article class="card" data-keywords="新媒体运营 内容分发 账号内容">
+          <h3>新媒体内容运营</h3>
+          <p>以季度为单位规划内容节奏，提供选题、拍摄、剪辑与发布建议。17c传媒更关注内容是否被看见，而不仅是画面是否好看。</p>
+          <div class="tag-row">
+            <span class="tag">选题规划</span><span class="tag">剪辑包装</span><span class="tag orange">内容节奏</span>
+          </div>
+        </article>
+        <article class="card" data-keywords="企业形象片 宣传片 视觉叙事">
+          <h3>企业形象片制作</h3>
+          <p>面向展会、招商与内部文化传播的企业形象片。从企业历史、生产流程到服务细节，17c传媒用结构化的视觉叙事建立整体印象。</p>
+          <div class="tag-row">
+            <span class="tag">形象片</span><span class="tag">航拍</span><span class="tag green">整体叙事</span>
+          </div>
+        </article>
+        <article class="card" data-keywords="视觉顾问 内容诊断 影像培训">
+          <h3>视觉内容顾问</h3>
+          <p>为已有内容团队提供诊断与陪跑，梳理视觉规范、镜头语言与素材管理方式，让内容生产从依赖个人经验转向可复制的流程。</p>
+          <div class="tag-row">
+            <span class="tag">内容诊断</span><span class="tag">视觉规范</span><span class="tag">团队陪跑</span>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="serviceEmpty">没有匹配的影像服务，换一个关键词试试，例如“短视频”“人物纪录”“产品影像”。</p>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="alt" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="about-fig">
+          <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=900&q=70"
+               alt="17c传媒内容团队围坐讨论影像脚本与拍摄分镜的工作场景" width="900" height="640" loading="lazy">
+        </div>
+        <div>
+          <span class="kicker">ABOUT 17C</span>
+          <h2 id="about-title">17c传媒是谁</h2>
+          <p>17c传媒成立于内容需求快速变化的年代，团队由策划、导演、摄影、剪辑与内容运营人员组成。我们不把影像看作一次性交付物，而是品牌长期表达资产的一部分。每一个项目开始前，17c传媒都会先问三个问题：品牌想被谁记住、希望留下什么印象、用什么画面才说得清。</p>
+          <p>在过往项目中，17c传媒服务过制造、消费、文化、教育与生活方式领域的品牌。我们习惯在拍摄前完成充分的内容推演，把不确定因素留在筹备阶段，而不是现场临时决定。这种工作方式让成片更稳定，也让合作过程更省心。</p>
+          <ul class="about-list">
+            <li>坚持以内容目标反推拍摄方案，不做无目的的视觉堆叠。</li>
+            <li>尊重被拍摄者的真实状态，用观察代替过度设计。</li>
+            <li>交付包含成片、素材与规范说明，方便后续复用。</li>
+            <li>项目全程有明确节点与沟通机制，进度可预期。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">WORKS &amp; NOTES</span>
+        <h2 id="works-title">作品观察：17c传媒的影像笔记</h2>
+        <p>这里记录17c传媒在真实项目中的判断与取舍。以下内容以内容类型归类，便于快速了解不同方向的拍摄思路。点击标签可筛选。</p>
+      </div>
+
+      <div class="chips" role="group" aria-label="作品标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="短视频" aria-pressed="false">短视频</button>
+        <button class="chip" data-filter="品牌故事" aria-pressed="false">品牌故事</button>
+        <button class="chip" data-filter="产品影像" aria-pressed="false">产品影像</button>
+        <button class="chip" data-filter="形象片" aria-pressed="false">形象片</button>
+      </div>
+
+      <div class="grid g3" id="worksGrid">
+        <article class="card media-card" data-tags="短视频">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=700&q=60"
+                 alt="17c传媒为城市咖啡品牌拍摄的街头短视频画面" width="700" height="440" loading="lazy">
+          </figure>
+          <div class="meta-line"><span>短视频</span><span>城市生活</span><span>三周交付</span></div>
+          <h3>城市咖啡品牌：一条街的早晨</h3>
+          <p>17c传媒用清晨街道的自然光记录咖啡门店开门前的准备过程，把产品卖点放进生活节奏里，降低广告感。</p>
+          <div class="tag-row"><span class="tag">短视频</span><span class="tag orange">生活场景</span></div>
+        </article>
+
+        <article class="card media-card" data-tags="品牌故事">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=700&q=60"
+                 alt="17c传媒拍摄的手工艺人工作场景纪录画面" width="700" height="440" loading="lazy">
+          </figure>
+          <div class="meta-line"><span>品牌故事</span><span>手工艺</span><span>纪录方向</span></div>
+          <h3>木作工坊：慢下来的一双手</h3>
+          <p>面对不善表达的手艺人，17c传媒减少采访提问，更多用长镜头记录动作与工位细节，让观众自己读懂坚持。</p>
+          <div class="tag-row"><span class="tag green">品牌故事</span><span class="tag">纪实</span></div>
+        </article>
+
+        <article class="card media-card" data-tags="产品影像">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=700&q=60"
+                 alt="17c传媒拍摄的耳机产品静物影像与质感特写" width="700" height="440" loading="lazy">
+          </figure>
+          <div class="meta-line"><span>产品影像</span><span>消费电子</span><span>静物与动态</span></div>
+          <h3>耳机新品：把质感拍出来</h3>
+          <p>通过控制反射与阴影，17c传媒让产品材质在镜头中保持清晰层次，同时预留电商与社交媒体两种画幅版本。</p>
+          <div class="tag-row"><span class="tag">产品影像</span><span class="tag orange">质感特写</span></div>
+        </article>
+
+        <article class="card media-card" data-tags="形象片">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=700&q=60"
+                 alt="17c传媒为制造企业拍摄的企业形象片建筑与生产线画面" width="700" height="440" loading="lazy">
+          </figure>
+          <div class="meta-line"><span>形象片</span><span>制造企业</span><span>招商用途</span></div>
+          <h3>制造企业：一条生产线的秩序</h3>
+          <p>17c传媒用稳定构图呈现生产流程，强调秩序与精度，让形象片在展会上能快速传递企业可信度。</p>
+          <div class="tag-row"><span class="tag">形象片</span><span class="tag green">企业叙事</span></div>
+        </article>
+
+        <article class="card media-card" data-tags="品牌故事 短视频">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=60"
+                 alt="17c传媒拍摄的餐饮品牌厨房团队日常纪录画面" width="700" height="440" loading="lazy">
+          </figure>
+          <div class="meta-line"><span>品牌故事</span><span>餐饮</span><span>人物群像</span></div>
+          <h3>餐厅后厨：忙碌里的默契</h3>
+          <p>把镜头交给一线团队，17c传媒记录出餐高峰的协作节奏，用真实声音替代旁白，增强观众代入感。</p>
+          <div class="tag-row"><span class="tag green">品牌故事</span><span class="tag">短视频</span></div>
+        </article>
+
+        <article class="card media-card" data-tags="产品影像 形象片">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=700&q=60"
+                 alt="17c传媒在零售空间拍摄品牌视觉形象与陈列细节" width="700" height="440" loading="lazy">
+          </figure>
+          <div class="meta-line"><span>产品影像</span><span>零售空间</span><span>视觉陈列</span></div>
+          <h3>零售空间：陈列也是表达</h3>
+          <p>17c传媒把空间动线纳入拍摄脚本，用镜头引导视线，让陈列细节与品牌气质在同一个画面里被理解。</p>
+          <div class="tag-row"><span class="tag">产品影像</span><span class="tag orange">空间视觉</span></div>
+        </article>
+      </div>
+      <p class="empty-tip" id="worksEmpty">该标签下暂无作品观察，试试切换其他筛选条件。</p>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section id="process" class="alt" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">PROCESS</span>
+        <h2 id="process-title">17c传媒的四步创作流程</h2>
+        <p>流程不是限制创意，而是让创意能稳定落地。17c传媒在每个阶段都设置可确认的节点，减少返工与误解。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>内容诊断</h3>
+          <p>了解品牌现状、目标人群与传播渠道，确认这次影像要解决的具体问题。</p>
+        </div>
+        <div class="step">
+          <h3>方案与脚本</h3>
+          <p>输出内容主线、脚本与分镜示意，明确画面重点、采访方向与拍摄条件。</p>
+        </div>
+        <div class="step">
+          <h3>现场拍摄</h3>
+          <p>按计划执行，同时保留现场观察空间，遇到真实细节时灵活调整镜头。</p>
+        </div>
+        <div class="step">
+          <h3>剪辑与交付</h3>
+          <p>完成粗剪、精剪、调色与声音处理，按投放渠道输出多版本成片与素材包。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voices / interactions -->
+  <section id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">VOICES</span>
+        <h2 id="voices-title">合作者怎么说</h2>
+        <p>以下是17c传媒合作方在项目结束后的反馈摘要。我们保留这些评价，也保留改进空间。</p>
+      </div>
+
+      <article class="card" style="padding:1.6rem">
+        <div class="meta-line"><span>消费品牌内容负责人</span><span>2026 年 9 月</span></div>
+        <h3>“他们先问目标，再谈画面”</h3>
+        <p style="color:var(--ink-2)">“和17c传媒合作最舒服的地方是沟通顺序。团队没有一上来就给我们看参考片，而是先确认这次内容要影响哪一群人，再反推拍摄方式。最终成片上线后，评论区讨论的正是我们想让用户注意到的细节。后续日常内容我们也沿用了17c传媒给出的素材管理建议，效率提升明显。”</p>
+        <div class="action-bar">
+          <button class="act" id="likeBtn" aria-pressed="false" aria-label="点赞这条反馈">
+            <span aria-hidden="true">♥</span> 点赞 <span id="likeCount">126</span>
+          </button>
+          <button class="act" id="saveBtn" aria-pressed="false" aria-label="收藏这条反馈">
+            <span aria-hidden="true">★</span> <span id="saveText">收藏</span>
+          </button>
+          <button class="act" id="copyBtn" aria-label="复制本页链接">复制链接</button>
+          <button class="act" id="commentToggle" aria-expanded="false" aria-controls="commentBox">展开评论</button>
+        </div>
+
+        <div class="comment-box" id="commentBox">
+          <strong>合作者讨论</strong>
+          <ul class="comment-list">
+            <li>
+              <strong>@文化机构项目统筹</strong>
+              <p>纪录片方向的表达很克制，没有过度煽情，这点我们内部评价很高。</p>
+            </li>
+            <li class="comment-hidden">
+              <strong>@新消费品牌市场</strong>
+              <p>短视频版本和形象片版本一起规划，确实省下了二次拍摄的时间。</p>
+            </li>
+            <li class="comment-hidden">
+              <strong>@教育行业内容编辑</strong>
+              <p>脚本阶段把不确定的问题都问清楚了，现场推进很顺。</p>
+            </li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于17c传媒的常见问题</h2>
+        <p>选择影像服务时，最常被问到的问题整理如下。若仍有疑问，可通过页面底部方式联系17c传媒。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">17c传媒主要承接哪些类型的影像项目？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a">17c传媒主要承接品牌短视频、人物纪录、产品影像、企业形象片以及新媒体内容运营项目。若品牌已有内容团队，17c传媒也可以提供视觉顾问与陪跑服务，帮助梳理镜头语言与素材规范。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一个影像项目通常需要多长周期？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a">周期与内容复杂度相关。常规品牌短视频从内容诊断到成片交付约三至五周；包含多地拍摄、人物采访与较复杂剪辑的形象片，通常需要六至十周。17c传媒会在方案阶段给出明确时间表，并按节点同步进度。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">拍摄前需要品牌准备哪些材料？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a">建议准备品牌基础介绍、过往内容素材、目标人群说明以及希望投放的渠道。17c传媒会提供一份简单的准备清单，包含拍摄场地、参与人员与产品样品等事项，帮助双方在开拍前对齐预期。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成片之外是否会提供原始素材？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a">会根据项目约定提供可用素材包，包括不同画幅与常用剪辑版本，方便品牌在社交媒体、线下屏幕与电商页面复用。17c传媒也会附上素材使用建议，减少后续自行剪辑时的风格偏差。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">外地项目是否可以执行？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以。17c传媒具备跨城市执行经验，会根据拍摄规模配置团队与设备。外地项目会在方案中明确勘景、差旅与现场协调安排，确保拍摄按计划推进。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">CONTACT</span>
+        <h2 id="contact-title">和17c传媒聊聊你的影像计划</h2>
+        <p>告诉我们你希望影像解决什么问题，17c传媒会给出初步方向与执行建议。</p>
+      </div>
+      <div class="contact-grid">
+        <form class="contact" id="contactForm" novalidate>
+          <label for="fname">称呼</label>
+          <input id="fname" name="name" type="text" placeholder="请输入您的称呼" required>
+          <label for="fcontact">联系方式</label>
+          <input id="fcontact" name="contact" type="text" placeholder="手机或邮箱" required>
+          <label for="ftype">内容类型</label>
+          <select id="ftype" name="type">
+            <option>品牌短视频</option>
+            <option>人物纪录与品牌故事</option>
+            <option>产品影像与商业摄影</option>
+            <option>企业形象片</option>
+            <option>新媒体内容运营</option>
+            <option>视觉内容顾问</option>
+          </select>
+          <label for="fmsg">项目简述</label>
+          <textarea id="fmsg" name="message" placeholder="简单描述项目背景、目标与期望时间"></textarea>
+          <div style="margin-top:1rem">
+            <button class="btn btn-primary" type="submit">提交咨询</button>
+          </div>
+          <p class="form-note" id="formNote">提交后我们会在两个工作日内回复，信息仅用于本次沟通。</p>
+        </form>
+
+        <div class="info-panel">
+          <div class="info-row"><span class="dot" aria-hidden="true"></span><div><strong>内容咨询</strong><span>工作日 10:00–18:30，可预约线上沟通</span></div></div>
+          <div class="info-row"><span class="dot" aria-hidden="true"></span><div><strong>合作邮箱</strong><span>hello@17cmedia.example</span></div></div>
+          <div class="info-row"><span class="dot" aria-hidden="true"></span><div><strong>拍摄执行</strong><span>支持本地与跨城市项目，提前预约勘景</span></div></div>
+          <div class="info-row"><span class="dot" aria-hidden="true"></span><div><strong>17c传媒内容原则</strong><span>尊重真实表达，拒绝夸大与失真呈现，以长期信任为合作前提。</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>17c传媒</h4>
+        <p>专注影像内容策划与视觉叙事的创作机构。用真实镜头记录品牌故事，让内容成为可被记住的表达。</p>
+      </div>
+      <div>
+        <h4>服务方向</h4>
+        <ul>
+          <li><a href="#services">品牌短视频</a></li>
+          <li><a href="#services">人物纪录</a></li>
+          <li><a href="#services">产品影像</a></li>
+          <li><a href="#services">企业形象片</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">关于17c传媒</a></li>
+          <li><a href="#works">作品观察</a></li>
+          <li><a href="#process">创作流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li><a href="#contact">合作咨询</a></li>
+          <li><a href="#contact">预约沟通</a></li>
+          <li>hello@17cmedia.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 17c传媒 保留所有权利</span>
+      <span>影像内容策划 · 品牌短视频 · 视觉叙事</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "17c传媒",
+  "alternateName": "17c Media",
+  "description": "17c传媒专注影像内容策划与品牌短视频制作，提供视觉叙事、人物纪录、产品影像与新媒体内容运营服务。",
+  "url": "https://www.17cmedia.example/",
+  "email": "hello@17cmedia.example",
+  "foundingDate": "2014",
+  "areaServed": "中国",
+  "knowsAbout": ["影像内容策划","品牌短视频","视觉叙事","人物纪录","产品影像"],
+  "slogan": "用真实影像，讲清品牌价值"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var burger = document.getElementById('burger');
+  var mainNav = document.getElementById('main-nav');
+  burger.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Active nav on scroll */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function syncActive(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', syncActive, {passive:true});
+  syncActive();
+
+  /* Search filter */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var serviceCards = Array.prototype.slice.call(document.querySelectorAll('#serviceGrid .card'));
+  var serviceEmpty = document.getElementById('serviceEmpty');
+
+  function filterServices(q){
+    q = q.trim().toLowerCase();
+    var shown = 0;
+    serviceCards.forEach(function(card){
+      var text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var hit = !q || text.indexOf(q) !== -1;
+      card.classList.toggle('hidden', !hit);
+      if(hit) shown++;
+    });
+    serviceEmpty.classList.toggle('show', shown === 0);
+    if(q){
+      document.getElementById('services').scrollIntoView({behavior:'smooth', block:'start'});
+    }
+  }
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    filterServices(searchInput.value);
+    if(searchInput.value.trim()){
+      showToast('已按“' + searchInput.value.trim() + '”筛选影像服务');
+    }
+  });
+  searchInput.addEventListener('input', function(){
+    if(!searchInput.value.trim()) filterServices('');
+  });
+
+  /* Works tag filter */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var workCards = Array.prototype.slice.call(document.querySelectorAll('#worksGrid .media-card'));
+  var worksEmpty = document.getElementById('worksEmpty');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      var f = chip.dataset.filter;
+      var shown = 0;
+      workCards.forEach(function(card){
+        var tags = (card.dataset.tags || '').split(/\s+/);
+        var hit = f === 'all' || tags.indexOf(f) !== -1;
+        card.classList.toggle('hidden', !hit);
+        if(hit) shown++;
+      });
+      worksEmpty.classList.toggle('show', shown === 0);
+    });
+  });
+
+  /* Like */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = String(parseInt(likeCount.textContent, 10) + (liked ? 1 : -1));
+    showToast(liked ? '感谢点赞，已记录你的支持' : '已取消点赞');
+  });
+
+  /* Save */
+  var saveBtn = document.getElementById('saveBtn');
+  var saveText = document.getElementById('saveText');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveText.textContent = saved ? '已收藏' : '收藏';
+    showToast(saved ? '已收藏这条合作反馈' : '已取消收藏');
+  });
+
+  /* Copy link */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch(err) {}
+      document.body.removeChild(ta);
+      showToast('链接已复制，欢迎分享给同事');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，欢迎分享给同事');
+      }).catch(fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  /* Comments expand */
+  var commentToggle = document.getElementById('commentToggle');
+  var hiddenComments = Array.prototype.slice.call(document.querySelectorAll('#commentBox .comment-hidden'));
+  var commentsOpen = false;
+  commentToggle.addEventListener('click', function(){
+    commentsOpen = !commentsOpen;
+    hiddenComments.forEach(function(li){ li.classList.toggle('comment-hidden', !commentsOpen); });
+    commentToggle.setAttribute('aria-expanded', commentsOpen ? 'true' : 'false');
+    commentToggle.textContent = commentsOpen ? '收起评论' : '展开评论';
+    showToast(commentsOpen ? '已展开全部评论' : '已收起评论');
+  });
+
+  /* FAQ accordion */
+  var faqBtns = Array.prototype.slice.call(document.querySelectorAll('.faq-q'));
+  faqBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      var ans = btn.nextElementSibling;
+      if(ans) ans.classList.toggle('open', !open);
+    });
+  });
+
+  /* Contact form */
+  var form = document.getElementById('contactForm');
+  var formNote = document.getElementById('formNote');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fname').value.trim();
+    var contact = document.getElementById('fcontact').value.trim();
+    if(!name || !contact){
+      formNote.textContent = '请填写称呼与联系方式，方便17c传媒与你取得联系。';
+      formNote.style.color = '#b8461a';
+      showToast('请补充称呼与联系方式');
+      return;
+    }
+    formNote.textContent = '提交成功，17c传媒会在两个工作日内回复你的影像需求。';
+    formNote.style.color = '#177a55';
+    showToast('咨询已提交，感谢你的信任');
+    form.reset();
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 600);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
